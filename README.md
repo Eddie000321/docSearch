@@ -13,6 +13,9 @@
 ## Goal
 Organize documents (ingest → chunk → embed) and deliver fast semantic search results that include citations (doc, page/heading, score) through a REST API.
 
+## Overview
+Evidence DocSearch emerged from a curiosity about how Applicant Tracking System (ATS) reviewers surface supporting documentation. The project explores how to quickly ingest hiring-related evidence, embed it for semantic lookup, and answer targeted ATS-style questions with transparent citations.
+
 ## Highlights
 - FastAPI service with `/api/v1/health`, `/api/v1/ingest`, and `/api/v1/ask` endpoints.
 - TXT ingestion baseline with PDF (via pdfplumber) and DOCX (heading-aware using python-docx) extractors.
