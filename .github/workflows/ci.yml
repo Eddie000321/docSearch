@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-dev.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+          python -m pip install -r requirements-dev.txt
+          python -m pip check
+
+      - name: Audit Python dependencies
+        run: python -m pip_audit -r requirements.txt -r requirements-dev.txt --progress-spinner off
+
+      - name: Compile Python sources
+        run: python -m compileall -q app.py config.py services scripts tests
+
+      - name: Verify synthetic fixture and public-data policy
+        run: |
+          python scripts/generate_synthetic_fixture.py --check
+          python scripts/check_public_data.py
+
+      - name: Run tests with warnings treated as errors
+        env:
+          EVIDENCE_DATA_DIR: ${{ runner.temp }}/evidence-docsearch
+          EVIDENCE_USE_FAKE_EMBEDDINGS: "1"
+        run: python -m pytest -q -W error

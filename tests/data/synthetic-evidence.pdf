@@ -1,0 +1,158 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 9 0 R /MediaBox [ 0 0 612 792 ] /Parent 8 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/Contents 10 0 R /MediaBox [ 0 0 612 792 ] /Parent 8 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+6 0 obj
+<<
+/PageMode /UseNone /Pages 8 0 R /Type /Catalog
+>>
+endobj
+7 0 obj
+<<
+/Author (Evidence DocSearch test suite) /CreationDate (D:20000101000000+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (Synthetic Evidence Fixture) /Trapped /False
+>>
+endobj
+8 0 obj
+<<
+/Count 2 /Kids [ 4 0 R 5 0 R ] /Type /Pages
+>>
+endobj
+9 0 obj
+<<
+/Length 1449
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+1 1 1 rg
+n 0 0 612 792 re f*
+.070588 .231373 .290196 rg
+n 0 698 612 94 re f*
+1 1 1 rg
+BT /F2 19 Tf 22.8 TL ET
+BT 1 0 0 1 54 738 Tm (Synthetic Operations Handbook) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 54 718 Tm (SYNTHETIC TEST FIXTURE - no real person or organization) Tj T* ET
+.043137 .447059 .521569 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 54 656 Tm (Incident Response) Tj T* ET
+BT /F1 10.5 Tf 12.6 TL ET
+.14902 .196078 .219608 rg
+BT 1 0 0 1 54 633 Tm (The fictional Northstar Lab records each incident with a case identifier, severity,) Tj T* ET
+BT 1 0 0 1 54 618 Tm (owner role, and review date. The API should return evidence snippets with a document) Tj T* ET
+BT 1 0 0 1 54 603 Tm (identifier, source page, relevance score, and matched text.) Tj T* ET
+.043137 .447059 .521569 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 54 564 Tm (Verification) Tj T* ET
+BT /F1 10.5 Tf 12.6 TL ET
+.14902 .196078 .219608 rg
+BT 1 0 0 1 54 541 Tm (A successful review confirms that every cited statement can be traced to this synthetic) Tj T* ET
+BT 1 0 0 1 54 526 Tm (handbook. No customer records, employment history, or contact details belong in) Tj T* ET
+BT 1 0 0 1 54 511 Tm (repository fixtures.) Tj T* ET
+.654902 .780392 .807843 RG
+n 54 54 m 558 54 l S
+.376471 .490196 .52549 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 54 38 Tm (Evidence DocSearch - synthetic fixture) Tj T* ET
+BT 1 0 0 1 517.08 38 Tm (Page 1 of 2) Tj T* ET
+ 
+endstream
+endobj
+10 0 obj
+<<
+/Length 1343
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+1 1 1 rg
+n 0 0 612 792 re f*
+.070588 .231373 .290196 rg
+n 0 698 612 94 re f*
+1 1 1 rg
+BT /F2 19 Tf 22.8 TL ET
+BT 1 0 0 1 54 738 Tm (Retention and Recovery) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 54 718 Tm (SYNTHETIC TEST FIXTURE - fictional operational policy) Tj T* ET
+.043137 .447059 .521569 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 54 656 Tm (Retention) Tj T* ET
+BT /F1 10.5 Tf 12.6 TL ET
+.14902 .196078 .219608 rg
+BT 1 0 0 1 54 633 Tm (Fictional case records are retained for thirty days in this example. A scheduled job) Tj T* ET
+BT 1 0 0 1 54 618 Tm (removes expired records and writes a count-only audit event.) Tj T* ET
+.043137 .447059 .521569 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 54 579 Tm (Recovery) Tj T* ET
+BT /F1 10.5 Tf 12.6 TL ET
+.14902 .196078 .219608 rg
+BT 1 0 0 1 54 556 Tm (If the local vector index and metadata disagree, the prototype must stop rather than) Tj T* ET
+BT 1 0 0 1 54 541 Tm (silently serving mismatched evidence. Production recovery requires an atomic storage) Tj T* ET
+BT 1 0 0 1 54 526 Tm (design that is outside this local demonstration.) Tj T* ET
+.654902 .780392 .807843 RG
+n 54 54 m 558 54 l S
+.376471 .490196 .52549 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 54 38 Tm (Evidence DocSearch - synthetic fixture) Tj T* ET
+BT 1 0 0 1 517.08 38 Tm (Page 2 of 2) Tj T* ET
+ 
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000514 00000 n 
+0000000708 00000 n 
+0000000776 00000 n 
+0000001075 00000 n 
+0000001140 00000 n 
+0000002640 00000 n 
+trailer
+<<
+/ID 
+[<520096140793634dfeadd013ede440fb><520096140793634dfeadd013ede440fb>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 7 0 R
+/Root 6 0 R
+/Size 11
+>>
+startxref
+4035
+%%EOF
