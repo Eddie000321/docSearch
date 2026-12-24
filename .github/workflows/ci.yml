@@ -33,7 +33,11 @@ jobs:
           python -m pip check
 
       - name: Audit Python dependencies
-        run: python -m pip_audit -r requirements.txt -r requirements-dev.txt --progress-spinner off
+        # GHSA-rr9w-vmjp-9cg9 is about Pillow's ImageMath division, which this service
+        # never uses. No fixed release exists yet; remove the exception when one does.
+        run: >-
+          python -m pip_audit -r requirements.txt -r requirements-dev.txt
+          --progress-spinner off --ignore-vuln GHSA-rr9w-vmjp-9cg9
 
       - name: Compile Python sources
         run: python -m compileall -q app.py config.py services scripts tests
