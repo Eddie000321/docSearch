@@ -1,6 +1,40 @@
 # Evidence DocSearch
 
-**For Reviewers**
+**A bounded FastAPI and FAISS document-search service that keeps every result
+traceable to its source document and location.**
+
+[![CI](https://github.com/Eddie000321/docSearch/actions/workflows/ci.yml/badge.svg)](https://github.com/Eddie000321/docSearch/actions/workflows/ci.yml)
+[![Portfolio case study](https://img.shields.io/badge/Portfolio-Case_Study-006f9c)](https://eddie000321.github.io/#case-docsearch)
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-API-009688?logo=fastapi&logoColor=white)
+![Tests](https://img.shields.io/badge/tests-7_deterministic-587812)
+
+## At a glance
+
+| Area | Evidence |
+| --- | --- |
+| Inputs | TXT, PDF, and DOCX with a 10 MB upload cap; PDFs limited to 50 pages |
+| Retrieval | Normalized sentence embeddings, FAISS search, source labels, and ranked snippets |
+| Verification | 7 deterministic tests covering ingest, attribution, limits, and failure paths |
+| Generated state | Runtime indexes and metadata use isolated temporary stores in tests |
+| Current boundary | No authentication, tenant isolation, deletion, compaction, or production quality claim |
+
+## Evidence flow
+
+```mermaid
+flowchart LR
+    Upload[TXT / PDF / DOCX] --> Validate[Bounded validation]
+    Validate --> Load[Type-aware loader]
+    Load --> Chunk[Deterministic chunks]
+    Chunk --> Embed[Normalized embeddings]
+    Embed --> Index[(FAISS index)]
+    Question[Question] --> Search[Ranked search]
+    Index --> Search
+    Search --> Evidence[Source label + score + snippet]
+```
+
+## Reviewer quickstart
+
 1. Run API: `uvicorn app:app --host 0.0.0.0 --port 8000`
 2. Ingest a sample document (see "Sample Documents" below):
    - TXT: `curl -F "file=@tests/data/sample.txt" http://localhost:8000/api/v1/ingest`
